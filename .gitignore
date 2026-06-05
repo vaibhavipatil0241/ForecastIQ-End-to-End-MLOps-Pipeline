@@ -1,0 +1,43 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+
+# MLflow
+mlruns/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# DVC Data
+raw/*.csv
+raw/*.parquet
+processed/*.csv
+processed/*.parquet
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Keep directory structure
+!.gitignore
